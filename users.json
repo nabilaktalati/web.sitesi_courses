@@ -1,0 +1,13 @@
+[
+  {
+    "id": "c7572a70-90a3-4686-92bc-bb74ee64b91c",
+    "role": "parent",
+    "name": "Test Parent",
+    "childName": "Test Child",
+    "email": "test87995515@example.com",
+    "phone": "123",
+    "salt": "80ed77b09cece6a988ca90fb10667f87",
+    "passwordHash": "37601181d2eb8baf959bd7104bbdde5693f71e77d4a9046a417366a6e85c79e5cc4766a480b40de7725a54537046d29d93191d12f8610fa2e796d7c75087ffe6",
+    "createdAt": "2026-05-25T16:45:17.060Z"
+  }
+]

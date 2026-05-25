@@ -1,0 +1,9 @@
+<svg width="480" height="360" viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="360" fill="#fff"/>
+  <path d="M68 132C119 112 165 118 219 155V245C162 207 116 204 68 228V132Z" fill="white" stroke="#0A0A0A" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M412 132C361 112 315 118 261 155V245C318 207 364 204 412 228V132Z" fill="white" stroke="#0A0A0A" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M99 120C141 111 181 123 219 154V225C173 192 133 184 99 198V120Z" stroke="#20208A" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M381 120C339 111 299 123 261 154V225C307 192 347 184 381 198V120Z" stroke="#20208A" stroke-width="14" stroke-linejoin="round"/>
+  <text x="240" y="148" text-anchor="middle" fill="#102E6E" font-family="Arial" font-size="62" font-weight="700">أهل الأثر</text>
+  <text x="240" y="315" text-anchor="middle" fill="#102E6E" font-family="Arial" font-size="34" font-weight="700">منصة أهل الأثر التعليمية</text>
+</svg>

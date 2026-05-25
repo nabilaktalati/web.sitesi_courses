@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة أهل الأثر</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="brand">
+          <img src="assets/ahl-alathar-logo.svg" alt="شعار منصة أهل الأثر" />
+          <span>منصة أهل الأثر</span>
+        </div>
+        <h1>تعليم القرآن الكريم للأولاد</h1>
+        <p>حلقات حفظ ومراجعة، متابعة لولي الأمر، ونظام اشتراك عبر التحويل البنكي وإرفاق الإيصال.</p>
+        <div class="stats">
+          <article><strong>12</strong><span>حلقة أسبوعية</span></article>
+          <article><strong>3</strong><span>مستويات حفظ</span></article>
+          <article><strong>24/7</strong><span>متابعة</span></article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <p>بوابة المنصة</p>
+          <h2>الدخول أو إنشاء حساب</h2>
+        </div>
+
+        <div class="account-switch">
+          <button class="account-tab active" type="button" data-view="login">تسجيل الدخول</button>
+          <button class="account-tab" type="button" data-view="register">حساب جديد</button>
+        </div>
+
+        <div class="role-switch">
+          <button class="role-option active" type="button" data-role="parent">ولي الأمر / الطالب</button>
+          <button class="role-option" type="button" data-role="teacher">المعلم</button>
+        </div>
+
+        <form class="form" id="loginForm" novalidate>
+          <label>البريد الإلكتروني<input id="email" type="email" placeholder="name@example.com" required /></label>
+          <label>
+            كلمة المرور
+            <div class="password-wrap">
+              <input id="password" type="password" placeholder="كلمة المرور" required />
+              <button id="togglePassword" type="button">عرض</button>
+            </div>
+          </label>
+          <button class="primary" type="submit">دخول المنصة</button>
+          <p class="message" id="formMessage"></p>
+        </form>
+
+        <form class="form" id="registerForm" hidden novalidate>
+          <label>الاسم الكامل<input id="fullName" type="text" placeholder="اسم ولي الأمر أو المعلم" required /></label>
+          <label id="childNameLabel">اسم الطالب<input id="childName" type="text" placeholder="اسم الطالب" required /></label>
+          <label>البريد الإلكتروني<input id="registerEmail" type="email" placeholder="name@example.com" required /></label>
+          <label>رقم الواتساب<input id="registerPhone" inputmode="tel" placeholder="+90 555 000 0000" required /></label>
+          <label>كلمة المرور<input id="registerPassword" type="password" placeholder="أنشئ كلمة مرور" required /></label>
+          <button class="primary" type="submit">إنشاء الحساب</button>
+          <p class="message" id="registerMessage"></p>
+        </form>
+
+        <div class="dashboard" id="dashboardPreview" hidden>
+          <div class="dashboard-head">
+            <div>
+              <p>لوحة المتابعة</p>
+              <h3 id="welcomeTitle">مرحباً بك</h3>
+            </div>
+            <button id="logoutButton" type="button">خروج</button>
+          </div>
+          <div class="task-list" id="taskList"></div>
+        </div>
+
+        <section class="payment">
+          <div class="section-head">
+            <p>الدفع والتحويل</p>
+            <h2>اختر الاشتراك وأرفق الإيصال</h2>
+          </div>
+          <div class="plans">
+            <button class="plan-card active" type="button" data-plan="شهري" data-price="25">
+              <span>شهري</span><strong>25$</strong><small>حلقتان أسبوعياً</small>
+            </button>
+            <button class="plan-card" type="button" data-plan="ثلاثة أشهر" data-price="65">
+              <span>ثلاثة أشهر</span><strong>65$</strong><small>متابعة وتقارير</small>
+            </button>
+          </div>
+          <div class="bank-box">
+            <div><span>اسم المستفيد</span><strong>منصة أهل الأثر التعليمية</strong></div>
+            <div><span>البنك</span><strong>اسم البنك هنا</strong></div>
+            <div><span>IBAN</span><strong dir="ltr">TR00 0000 0000 0000 0000 0000 00</strong></div>
+            <div><span>ملاحظة التحويل</span><strong>اسم الطالب + رقم ولي الأمر</strong></div>
+          </div>
+          <form class="form" id="paymentForm" novalidate>
+            <label>اسم الطالب<input id="studentName" type="text" placeholder="مثال: أحمد محمد" required /></label>
+            <label>رقم واتساب ولي الأمر<input id="guardianPhone" inputmode="tel" placeholder="+90 555 000 0000" required /></label>
+            <label>إيصال التحويل<input id="receiptFile" type="file" accept="image/*,.pdf" required /></label>
+            <button class="primary" type="submit">إرسال طلب الاشتراك <span id="payAmount">25$</span></button>
+            <p class="message" id="paymentMessage"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
